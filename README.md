@@ -18,7 +18,7 @@ Les consignes complètes, les critères de réussite et mes réponses aux questi
 
 | N° | Notion | Statut |
 | --- | --- | --- |
-| 1 | Le build : ce qu'Astro produit dans `dist/` | À faire |
+| 1 | Le build : ce qu'Astro produit dans `dist/` | Fait |
 | 2 | Les deux parties d'un fichier `.astro` | À faire |
 | 3 | Créer, importer et utiliser un composant | À faire |
 | 4 | Passer des données à un composant (props) | À faire |

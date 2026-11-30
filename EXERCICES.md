@@ -35,7 +35,9 @@ Les consignes ont été rédigées avec Claude, l'IA qui me sert de tuteur. Le c
 
 **Ma réponse**
 
-_À compléter._
+1. Le code écrit entre les `---` de `src/pages/index.astro` a disparu. Dans `dist/index.html` on a également la version d'Astro utilisée qui apparait à la place des accolades. (content={Astro.generator} -> content="Astro v7.4.13").
+Cela montre que le code d'un fichier `.astro` est exécuté au moment du build, et non dans le navigateur du visiteur. Seul le code à l'intérieur de balises `<script>` sera exécuté côté client.
+2. Le dossier `dist/` n'est pas envoyé sur GitHub car il est exclu depuis le `.gitignore`. On le regénère à chaque `npm run build` donc c'est inutile de le garder.
 
 ---
 
