@@ -61,7 +61,7 @@ Cela montre que le code d'un fichier `.astro` est exécuté au moment du build, 
 
 **Ma réponse**
 
-_À compléter._
+Le code écrit entre les `---` s'exécute sur ma machine lors du build ou lorsqu'on lance `npm run dev`.
 
 ---
 
