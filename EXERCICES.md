@@ -1,6 +1,6 @@
 # Consignes des exercices
 
-Sept exercices pour apprendre les bases d'Astro. Ils se suivent : chaque exercice reprend le code du précédent. Le projet de départ est le modèle minimal d'Astro 7 (`npm create astro@latest -- --template minimal`).
+Des exercices pour apprendre les bases d'Astro. Ils se suivent : chaque exercice reprend le code du précédent. Le projet de départ est le modèle minimal d'Astro 7 (`npm create astro@latest -- --template minimal`).
 
 Les consignes ont été rédigées avec Claude, l'IA qui me sert de tuteur. Le code et les réponses aux questions sont les miens.
 
@@ -187,3 +187,56 @@ Car le `<h1>` change entre chaque page alors que le layout contient seulement ce
 **Ma réponse**
 
 Ces fichiers apparaîtront à l'adresse `localhost:4321/blog/` et `localhost:4321/blog/premier-article`.
+
+---
+
+## Exercice 8 : des tokens de design en variables CSS
+
+**Objectif :** écrire une valeur de design (couleur, espacement) une seule fois et la réutiliser partout, grâce aux variables CSS.
+
+**Consigne**
+
+1. Crée un fichier `src/styles/global.css`.
+2. Déclares-y deux variables CSS sur `:root` : une couleur et un espacement. Donne-leur des noms en anglais qui décrivent leur rôle.
+3. Importe ce fichier dans le layout.
+4. Ajoute une balise `<style>` dans `Encadre.astro` qui utilise les deux variables.
+
+**C'est réussi quand**
+
+- Les deux encadrés utilisent la couleur et l'espacement définis dans `global.css`.
+- Si on change la valeur de la couleur dans `global.css`, les deux encadrés changent ensemble.
+- Les valeurs de la couleur et de l'espacement ne sont écrites nulle part ailleurs que dans `global.css`.
+
+**Question**
+
+Une variable déclarée sur `:root` est utilisable dans tout le site. Que se passe-t-il si on déclare une variable du même nom sur `.encadre` ? Essaie, puis explique.
+
+**Ma réponse**
+
+_À compléter._
+
+---
+
+## Exercice 9 : une police servie par le site lui-même
+
+**Objectif :** utiliser une police Google sans que le navigateur du visiteur contacte les serveurs de Google, grâce à l'API de polices d'Astro.
+
+**Consigne**
+
+1. Dans `astro.config.mjs`, déclare une police Google de ton choix avec l'API de polices d'Astro (`fonts` et `fontProviders`).
+2. Insère-la dans le `<head>` du layout avec le composant `<Font />`.
+3. Applique-la au `body` dans `global.css`, avec la variable CSS créée par Astro.
+
+**C'est réussi quand**
+
+- Le texte du site s'affiche dans la police choisie.
+- Dans l'onglet Réseau des outils de développement (F12), après un rechargement, aucune requête ne part vers `fonts.googleapis.com` ni `fonts.gstatic.com`.
+- `npm run build` se termine sans erreur.
+
+**Question**
+
+Par défaut, quelles graisses de la police Astro télécharge-t-il ? Que se passe-t-il à l'écran si la page utilise du gras alors que cette graisse n'a pas été déclarée ?
+
+**Ma réponse**
+
+_À compléter._
