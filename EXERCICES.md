@@ -186,4 +186,4 @@ Car le `<h1>` change entre chaque page alors que le layout contient seulement ce
 
 **Ma réponse**
 
-_À compléter._
+Ces fichiers apparaîtront à l'adresse `localhost:4321/blog/` et `localhost:4321/blog/premier-article`.

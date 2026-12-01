@@ -24,7 +24,7 @@ Les consignes complètes, les critères de réussite et mes réponses aux questi
 | 4 | Passer des données à un composant (props) | Fait |
 | 5 | Passer du HTML à un composant (slot) | Fait |
 | 6 | Créer un layout commun | Fait |
-| 7 | Plusieurs pages et des liens entre elles | À faire |
+| 7 | Plusieurs pages et des liens entre elles | Fait |
 
 ## Lancer le projet
 
