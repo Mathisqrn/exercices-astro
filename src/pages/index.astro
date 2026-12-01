@@ -1,35 +1,26 @@
 ---
 import Encadre from "../components/Encadre.astro";
+import Base from "../layouts/Base.astro";
 
 const prenom = "Mathis";
 const annee = 2026;
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Bonjour {prenom} !</h1>
-		<p>Nous sommes en {annee}.</p>
-		<Encadre titre="Mes projets">
-			<ul>
-				<li>WAKATU PROD</li>
-				<li>Agents IA</li>
-				<li>MCP</li>
-			</ul>
-		</Encadre>
-		<Encadre titre="Mes compétences">
-			<ul>
-				<li>HTML</li>
-				<li>CSS</li>
-				<li>Astro</li>
-			</ul>
-		</Encadre>
-	</body>
-</html>
+<Base title="Accueil">
+	<h1>Bonjour {prenom} !</h1>
+	<p>Nous sommes en {annee}.</p>
+	<Encadre titre="Mes projets">
+		<ul>
+			<li>WAKATU PROD</li>
+			<li>Agents IA</li>
+			<li>MCP</li>
+		</ul>
+	</Encadre>
+	<Encadre titre="Mes compétences">
+		<ul>
+			<li>HTML</li>
+			<li>CSS</li>
+			<li>Astro</li>
+		</ul>
+	</Encadre>
+</Base>

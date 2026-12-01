@@ -161,7 +161,7 @@ Pourquoi le `<h1>` est-il écrit dans la page et pas dans le layout ?
 
 **Ma réponse**
 
-_À compléter._
+Car le `<h1>` change entre chaque page alors que le layout contient seulement ce qui est commun.
 
 ---
 
