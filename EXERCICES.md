@@ -110,7 +110,7 @@ Essaie d'afficher la variable du titre directement dans `index.astro`. Que se pa
 
 **Ma réponse**
 
-_À compléter._
+Une page d'erreur s'affiche avec le message `titre is not defined` et me montre la ligne. La variable `titre` n'existe que dans `Encadre.astro`. Le seul moyen de faire passer une valeur de la page vers le composant, ce sont les props. Et c'est toujours le composant qui reçoit qui lit `Astro.props`, jamais la page qui envoie.
 
 ---
 
