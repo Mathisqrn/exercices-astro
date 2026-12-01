@@ -22,7 +22,7 @@ Les consignes complètes, les critères de réussite et mes réponses aux questi
 | 2 | Les deux parties d'un fichier `.astro` | Fait |
 | 3 | Créer, importer et utiliser un composant | Fait |
 | 4 | Passer des données à un composant (props) | Fait |
-| 5 | Passer du HTML à un composant (slot) | À faire |
+| 5 | Passer du HTML à un composant (slot) | Fait |
 | 6 | Créer un layout commun | À faire |
 | 7 | Plusieurs pages et des liens entre elles | À faire |
 

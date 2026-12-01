@@ -134,7 +134,7 @@ Pour un titre, on utilise une prop. Pour une liste, on utilise le slot. Quand ch
 
 **Ma réponse**
 
-_À compléter._
+On utilise `<slot />` quand on veut mettre un morceau de HTML et pas juste un titre pour ce cas là on utiliserait une prop.
 
 ---
 
