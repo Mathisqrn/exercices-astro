@@ -86,7 +86,7 @@ Essaie d'écrire le nom du composant en minuscules dans la page. Que se passe-t-
 
 **Ma réponse**
 
-_À compléter._
+Si on écrit `<encadre />` Astro pense que c'est une balise HTML inconnue et n'affiche pas le composant. On peut le voir en inspectant le code de la page : il y a une balise ouvrante et une balise fermante `<encadre></encadre>` vide.
 
 ---
 

@@ -20,7 +20,7 @@ Les consignes complètes, les critères de réussite et mes réponses aux questi
 | --- | --- | --- |
 | 1 | Le build : ce qu'Astro produit dans `dist/` | Fait |
 | 2 | Les deux parties d'un fichier `.astro` | Fait |
-| 3 | Créer, importer et utiliser un composant | À faire |
+| 3 | Créer, importer et utiliser un composant | Fait |
 | 4 | Passer des données à un composant (props) | À faire |
 | 5 | Passer du HTML à un composant (slot) | À faire |
 | 6 | Créer un layout commun | À faire |
