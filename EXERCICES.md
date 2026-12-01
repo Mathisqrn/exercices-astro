@@ -213,7 +213,7 @@ Une variable déclarée sur `:root` est utilisable dans tout le site. Que se pas
 
 **Ma réponse**
 
-_À compléter._
+Si on déclare une variable du même nom sur `.encadre`, la nouvelle valeur ne sera valable qu'à l'intérieur de l'élément `.encadre` et de ses enfants, y compris le contenu passé par le slot. Le reste de la page garde la valeur déclarée sur `:root`.
 
 ---
 

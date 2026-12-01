@@ -6,3 +6,10 @@ const { titre } = Astro.props;
 	<h2>{titre}</h2>
 	<slot />
 </section>
+
+<style>
+	h2 {
+		background-color: var(--color-title-background);
+		padding: var(--space-l);
+	}
+</style>
