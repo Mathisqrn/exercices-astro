@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { Font } from "astro:assets";
 
 const { title } = Astro.props;
 ---
@@ -12,6 +13,7 @@ const { title } = Astro.props;
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
+		<Font preload cssVariable="--font-inter"/>
 	</head>
 	<body>
 		<slot />

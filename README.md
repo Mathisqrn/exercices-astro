@@ -26,7 +26,7 @@ Les consignes complètes, les critères de réussite et mes réponses aux questi
 | 6 | Créer un layout commun | Fait |
 | 7 | Plusieurs pages et des liens entre elles | Fait |
 | 8 | Des tokens de design en variables CSS | Fait |
-| 9 | Une police servie par le site lui-même | À faire |
+| 9 | Une police servie par le site lui-même | Fait |
 
 ## Lancer le projet
 

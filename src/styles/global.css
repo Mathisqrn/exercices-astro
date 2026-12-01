@@ -2,3 +2,7 @@
 	--color-title-background: red;
 	--space-l: 20px;
 }
+
+body {
+	font-family: var(--font-inter);
+}

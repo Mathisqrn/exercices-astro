@@ -239,4 +239,4 @@ Par défaut, quelles graisses de la police Astro télécharge-t-il ? Que se pass
 
 **Ma réponse**
 
-_À compléter._
+Par défaut, Astro ne télécharge que la graisse 400. Si la page utilise du gras alors que cette graisse n'est pas déclarée, le navigateur simule le gras en épaississant artificiellement les lettres (faux gras), ce qui donne un rendu moins net. Il faut ajouter la graisse dans l'option `weights` de la configuration.
